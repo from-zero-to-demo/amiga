@@ -6,7 +6,7 @@ own music.
 
 ## Getting the code onto your Amiga
 
-**`Zero-Code.adf`** is a floppy disk image with all of it, one drawer per chapter. Insert it in
+**`ZEROCODE.ADF`** is a floppy disk image with all of it, one drawer per chapter. Insert it in
 your emulator, or write it to a disk or a Gotek for a real A1200, then copy it to the hard disk as
 Chapter 0 describes:
 
@@ -25,7 +25,7 @@ The same files are in [`code/`](code/) as plain text, for reading on your PC.
 | `code/common/startup.s` | Takes the machine over from the OS and gives it back (Chapter 3) |
 | `code/ch18/zero.s` | The finished demo. It INCLUDEs `music.s` and the part files `p1-intro.s`… |
 | `tools/make-install-adf.sh` | Builds Chapter 0's `Install.adf`: downloads LhA, ReqTools and AsmPro from [Aminet](https://aminet.net) |
-| `tools/make-code-adf.sh` | Rebuilds `Zero-Code.adf` from `code/` |
+| `tools/make-code-adf.sh` | Rebuilds `ZEROCODE.ADF` from `code/` |
 
 Both scripts need `xdftool` from [amitools](https://github.com/cnvogelg/amitools)
 (`pip install amitools`). The install script also needs `curl` and `unzip`.

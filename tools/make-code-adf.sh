@@ -1,5 +1,5 @@
 #!/bin/sh
-# Build Zero-Code.adf (volume name ZeroCode) from the book's code/ folder.
+# Build ZEROCODE.ADF (volume name ZeroCode) from the book's code/ folder.
 #
 #   sh tools/make-code-adf.sh [output.adf]
 #
@@ -7,7 +7,7 @@
 set -eu
 
 HERE=$(cd "$(dirname "$0")/.." && pwd)
-OUT=${1:-Zero-Code.adf}
+OUT=${1:-ZEROCODE.ADF}
 
 rm -f "$OUT"
 xdftool "$OUT" create + format ZeroCode ffs
