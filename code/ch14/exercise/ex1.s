@@ -60,7 +60,7 @@ notyet:
 	move.w	d0,(a0)
 moved:
 	btst	#6,$bfe001
-	bne.s	frame
+	bne	frame		; no .s: the loop is too long for a short hop
 	rts
 
 showing:	dc.l	screen1

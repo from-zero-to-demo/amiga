@@ -59,7 +59,7 @@ notline:
 	addq.w	#1,col
 done:
 	btst	#6,$bfe001
-	bne.s	frame
+	bne	frame		; no .s: the loop is too long for a short hop
 	rts
 
 ; putchar: draw character d0 at col, row. Changes d0, d1, a1, a2.

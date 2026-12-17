@@ -133,7 +133,7 @@ drawn:
 	move.l	d1,drawing
 
 	btst	#6,$bfe001
-	bne.s	frame
+	bne	frame		; no .s: the loop is too long for a short hop
 	rts
 
 ; show: put the screen at d0 (two planes) into the copper list. Changes d1.
