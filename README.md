@@ -21,7 +21,7 @@ The same files are in [`code/`](code/) as plain text, for reading on your PC.
 | Path | Contents |
 |---|---|
 | `code/chNN/step1.s`… | Each chapter's steps, in the order the book builds them |
-| `code/chNN/ex1.s`, `ex2.s` | Solutions to the ★★ and ★★★ exercises |
+| `code/chNN/exercise/` | Solutions to the ★★ and ★★★ exercises: `ex1.s`, `ex2.s` |
 | `code/common/startup.s` | Takes the machine over from the OS and gives it back (Chapter 3) |
 | `code/ch18/zero.s` | The finished demo. It INCLUDEs `music.s` and the part files `p1-intro.s`… |
 | `tools/make-install-adf.sh` | Builds Chapter 0's `Install.adf`: downloads LhA, ReqTools and AsmPro from [Aminet](https://aminet.net) |

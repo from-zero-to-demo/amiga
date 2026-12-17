@@ -95,4 +95,4 @@ blank:				; a copper list with nothing in it
 	INCLUDE	"ZERO:ch18/p3-glenz.s"
 	INCLUDE	"ZERO:ch18/p4-sunset.s"
 	INCLUDE	"ZERO:ch18/p5-plasma.s"
-	INCLUDE	"ZERO:ch18/p6-gem.s"
+	INCLUDE	"ZERO:ch18/exercise/p6-gem.s"
