@@ -1,0 +1,5 @@
+# made by tools/make-install-adf.sh on your machine: never commit these
+Install.adf
+aminet-downloads/
+*.hdf
+*.rom
